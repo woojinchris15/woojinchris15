@@ -24,5 +24,9 @@
 <img src="https://img.shields.io/badge/Sketchup-005F9E?style=flat-square&logo=sketchup&logoColor=white"/>
 
 
-<!-- 백준 Solved.ac 프로필 -->
-[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=woojinchris15)](https://solved.ac/woojinchris15)
+<br>
+
+<a href="https://solved.ac/woojinchris15">
+  <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=woojinchris15">
+</a>
+<br><br>
